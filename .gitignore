@@ -1,0 +1,14 @@
+# Credenciais e tokens
+.env
+.env.*
+!.env.example
+tokens.json
+
+# Dados locais
+*.db
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+.venv/
