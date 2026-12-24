@@ -5,6 +5,7 @@
 tokens.json
 
 # Dados locais
+data/
 *.db
 *.sqlite3
 

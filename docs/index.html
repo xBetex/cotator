@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR" data-mode="demo">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Cotator: preços, estoque e competição dos seus próprios anúncios no Mercado Livre.">
+<title>Cotator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p id="demo-note" class="demo" hidden><strong>Demonstração com dados fictícios.</strong> Você pode editar tudo; nada é enviado ao Mercado Livre.</p>
+<header>
+  <div>
+    <h1>Cotator</h1>
+    <p class="muted">Preço, estoque e competição dos seus anúncios no Mercado Livre</p>
+  </div>
+  <div class="actions">
+    <a id="connect" class="button" href="/login" hidden>Conectar conta</a>
+    <button id="sync" class="button" hidden>Sincronizar anúncios</button>
+    <button id="disconnect" class="quiet" hidden>Desconectar</button>
+  </div>
+</header>
+<main>
+  <p id="message" role="status" aria-live="polite"></p>
+  <section id="summary" class="summary" aria-label="Resumo"></section>
+  <div class="filters">
+    <label>Buscar <input id="search" type="search" placeholder="Nome ou código"></label>
+    <label>Mostrar
+      <select id="filter">
+        <option value="all">Todos os anúncios</option>
+        <option value="attention">Precisam de atenção</option>
+        <option value="active">Ativos</option>
+        <option value="paused">Pausados</option>
+      </select>
+    </label>
+  </div>
+  <section id="items" aria-label="Anúncios"></section>
+</main>
+<footer class="muted">
+  <p>Projeto independente, sem vínculo com o Mercado Livre. <a href="https://github.com/xBetex/cotator">Código e documentação</a></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
